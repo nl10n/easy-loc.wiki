@@ -12,4 +12,4 @@ This tool will generate a list of files from a website scraped from the internet
 This tool will delete any files marked as nontranslatable in an excel sheet list of files. The result will be a package of files that is appropriate to be uploaded to a TMS or CAT tool.
 # [HTML in XLSX to DOC](https://github.com/nl10n/easy-loc/blob/master/html_to_doc_public.py)
 
-HTML text is stored within cells of an MS Excel workbook. This script extracts the HTML and saves it to a .doc file with a filename created from text on the same row as the HTML. The .doc file will retain all the formatting of the HTML. This code is useful for generating documents for in-context review.
+For when HTML text is stored within cells of an MS Excel workbook, This script extracts the HTML and saves it to a .doc file with a filename created from text on the same row as the HTML. The .doc file will retain all the formatting of the HTML. This code is useful for generating documents for in-context review.
